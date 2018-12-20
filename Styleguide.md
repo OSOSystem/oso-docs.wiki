@@ -7,7 +7,7 @@ https://kotlinlang.org/docs/reference/coding-conventions.html
 ## Backend
 ### Services
 Every Service which is going to be written should implement an Interface.<br>
-Interfaces should be placed under ``services/``. Implementations should be located under a separate package named ``services/impl``.
+Interfaces should be placed under [services/](https://github.com/OSOSystem/oso-backend/tree/develop/src/main/kotlin/org/oso/core/services). Implementations should be located under a separate package named [services/impl](https://github.com/OSOSystem/oso-backend/tree/develop/src/main/kotlin/org/oso/core/services/impl).
 
 ### Data Flow
 Every Controller should use services for executing business logic.
