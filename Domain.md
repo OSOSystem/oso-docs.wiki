@@ -1,9 +1,8 @@
-Our domain is not that big but there are still some terms we use which we have agreed on.<br>
-These terms are represented in our code base and we want to give everyone a basic understanding of what they mean.
+Our domain is not that big but there are still some terms we use which we have agreed on. These terms are represented in our code base and we want to give everyone a basic understanding of what they mean.
 
 <br>
 
-| Name | Meaning |
+| Term | Meaning |
 | ---- | ------- |
 | Help-Requester | A person which requests help |
 | Help-Provider | A person who will help the help-requester |
