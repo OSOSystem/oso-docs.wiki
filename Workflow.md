@@ -9,7 +9,8 @@ If an issue in master is detected a hotfix branch is created from master, once t
 https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
 # Issues
-When working on an issue the issue number should be mentioned in the branch e.g. ``#19-a-small-description``.
+When working on an issue the issue number should be mentioned in the branch e.g.<br>
+``#19-a-small-description``.
 
 # Commits
 It would be nice if the commit would reference the issue number.<br>
