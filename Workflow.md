@@ -7,11 +7,3 @@ The **master** branch has to be in a runnable state at any time.
 If an issue in master is detected a hotfix branch is created from master, once the hotfix is complete it is merged to both develop and master.
 
 https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-
-# Issues
-When working on an issue the issue number should be mentioned in the branch e.g.<br>
-``#19-a-small-description``.
-
-# Commits
-It would be nice if the commit would reference the issue number.<br>
-This could look like this e.g. ``#19 Add delete method in help-requester service``.
