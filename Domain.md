@@ -6,6 +6,6 @@ Our domain is not that big but there are still some terms we use which we have a
 | ---- | ------- |
 | Help-Requester | A person which requests help |
 | Help-Provider | A person who will help the help-requester |
-| Emergency | A signal which is sent by a help-requester to a group of help-providers |
+| Emergency | A signal which is sent by a help-requester to a group of help-provider |
 | Device | A device which sends out an emergency e.g. a smartphone |
 | Notification | When a emergency is sent the help-providers will receive a notification via app or email |
