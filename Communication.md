@@ -57,3 +57,47 @@ Apache Kafka
 * built in event sourcing
 
 As one can see, there is no clear result, which one would/could be better. While Kafka has much more functionality (which may not be needed), RabbitMQ is much less complicated and ressource hungry. For OSO we decided to use Kafka as the old saying goes "an ounce of prevention is worth a pound of cure"
+
+# Synchronous Communication
+Although you should always use asynchronous communication between services their will always be those one or two situations where it is simple needed to speak synchron. Therefor we needed to decied how to do that.
+
+First choice is using Websockets or using HTTP.
+* Using Websocket you sent raw data and so have to define an own protocol (or use one, just like plain Socket communication)
+* In HTTP you have many predefined states/functions (just mention the status-codes plus the response-content)
+* Websockets can push data while HTTP only supports Pull
+
+As we do not have the urge for explicit Push-notifications we are not willing to implement the missing functions in Websockets, those were no option for us.
+
+Next we needed to choose between the HTTP-protocol to use.
+
+REST
+* Almost Standard
+* rigid endpoints - rigid responses - rigid requests - it is all predefined what can be done, which data will be sent and which data will be received
+
+gRPC
+* easiest for clients
+* based on HTTP 2
+* all pros and cons of RPC
+* poor documentation - most just sample-code with no or quiet less additional information
+* No standard API across languages
+* weird error-handling compared to "normal" HTTP
+
+Falcor
+* Pure JSon
+* Everything described as one giant JSON-Model
+* Sources, etc. can still be from various sources
+* functions are nested as nodes within the JSon-graph
+* Arrays are described as Maps with key "0", "1", "2", ...
+* JSon-Arrays are used to describe the path to the data to receive
+* Elements of those Arrays can be filters (a range, regex, etc.)
+
+GraphQL
+* define schemas for retrieval
+* schemas can be merged from multiple source
+* query are sent to retrieve the data of schema i want in the format i want
+* define mutations for commands
+* definition is done via an own c-like language
+* various filters and/or variables can be used/defined for a retrieval just like wanted
+
+Although gRPC is used by Google and adapted by a few others it seems to be still in an early phase. Togehter with the poor documentation we decided against it.
+Falcor and GraphQL both address the same problem - get only but all of what you want and how you want it. Currently we do not see OSO getting a huge data-hierarchy justifying those two. Even if it would only be valid if those data needed to be transferred between the services which we do not see neither. We decided to use REST as it is almost standard at the moment and the cost of learning Falcor or GraphQl does not exceed the pros of those two.
