@@ -5,6 +5,7 @@ Our domain is not that big but there are still some terms we use which we have a
 | Term | Meaning |
 | ---- | ------- |
 | Communication Channel | Any  channel through which OSO can communicate with a HR or HP. This could be anything like a phonenumber, email-address or even another Device. |
+| Coordinates | Coordinates always means the geographic coordinates in longitude and latitude |
 | Device | Any Device that can connect with OSO to send or receive data or Emergencies |
 | DeviceTrigger | All kinds of Actions that can be triggered by a Device of a specific DeviceType (i. e. Button1 clicked, Button2 clicked, double-click, ...) |
 | DeviceType | The type of a Device, i. e. Reachfar, Smartphone, Flick-Button |
